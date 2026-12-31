@@ -23,8 +23,8 @@
  
 📕 **Latest Blog Posts**
 <!-- BLOG-POST-LIST:START -->
-- [Understanding of  Inter-AI Morality](https://medium.com/@manojkumal/the-era-of-1-bit-llm-9a7bd27761c6](https://medium.com/@manojkumal/inter-ai-morality-how-ai-agents-treat-each-other-and-why-it-matters-6542d800656b)
-- [Summary of Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models](https://medium.com/@manojkumal/the-era-of-1-bit-llm-9a7bd27761c6](https://medium.com/@manojkumal/what-metr-found-about-ai-alignment-at-anthropic-657b9d194f4e)
+- [Understanding of  Inter-AI Morality](https://medium.com/@manojkumal/inter-ai-morality-how-ai-agents-treat-each-other-and-why-it-matters-6542d800656b)
+- [Summary of Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models](https://medium.com/@manojkumal/what-metr-found-about-ai-alignment-at-anthropic-657b9d194f4e)
 - [The Era of 1-Bit LLM](https://medium.com/@manojkumal/the-era-of-1-bit-llm-9a7bd27761c6)
 - [Summary of Mistral 7B](https://medium.com/tai-blog/summary-of-mistral-7b-1d5ca9a6c17c)
 - [Sliding Window Attention](https://medium.com/@manojkumal/sliding-window-attention-565f963a1ffd)
